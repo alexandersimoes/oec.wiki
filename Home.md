@@ -1,0 +1,1 @@
+Welcome to the atlas_economic_complexity wiki!
