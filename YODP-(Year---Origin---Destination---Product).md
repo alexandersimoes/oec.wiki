@@ -1,8 +1,9 @@
-# Raw Trade Data Column Descriptions<sup>*</sup>
+# YODP (Year - Origin - Destination - Product)
+
+## Database Columns <sup>*</sup>
 
 <sup>*</sup> _primary keys in bold_
 
-### YODP (Year - Origin - Destination - Product)
 Column ID | Description
 --- | --- 
 **`year`** | **Year**
