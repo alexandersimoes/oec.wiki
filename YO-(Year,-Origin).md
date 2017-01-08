@@ -7,7 +7,7 @@
 Column ID | Description
 --- | --- 
 **`year`** | **Year**
-**`origin_id`** | **Origin (country) ID**
+**`origin_id`** | **[Origin (country) ID](https://github.com/alexandersimoes/oec/wiki/Attributes#countries)**
 `export_val` | Nominal value of exports
 `import_val` | Nominal value of imports
 `top_export_hs4` | Top exported HS4 product for that country in that year
