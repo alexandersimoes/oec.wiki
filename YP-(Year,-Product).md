@@ -7,7 +7,7 @@
 Column ID | Description
 --- | --- 
 **`year`** | **Year**
-**`prod_id`** | **Product ID**
+**`prod_id`** | **[Product ID](https://github.com/alexandersimoes/oec/wiki/Attributes#products-sitc-hs92-hs96-hs02-hs07)**
 `prod_id_len` | Product ID length (6 or 8)*
 `export_val` | Nominal value of exports
 `import_val` | Nominal value of imports
