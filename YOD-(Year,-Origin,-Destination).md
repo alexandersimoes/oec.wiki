@@ -7,8 +7,8 @@
 Column ID | Description
 --- | --- 
 **`year`** | **Year**
-**`origin_id`** | **Origin (country) ID**
-**`dest_id`** | **Destination (country) ID**
+**`origin_id`** | **[Origin (country) ID](https://github.com/alexandersimoes/oec/wiki/Attributes#countries)**
+**`dest_id`** | **[Destination (country) ID](https://github.com/alexandersimoes/oec/wiki/Attributes#countries)**
 `export_val` | Nominal value of exports
 `import_val` | Nominal value of imports
 `export_val_growth_pct` | Percentage growth of export_val over past year
